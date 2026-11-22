@@ -2,7 +2,6 @@
 
 A personal, explainable model that learns which songs you skip and why, from your own Spotify listening history, then recommends songs you're likely to finish. A Streamlit web app lets anyone upload their own Spotify export and get the same analysis.
 
-- Plan and decisions: [PROJECT_PLAN.md](PROJECT_PLAN.md)
 - Architecture: [docs/architecture.html](docs/architecture.html) (open in a browser)
 
 ## Setup
