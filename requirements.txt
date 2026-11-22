@@ -1,0 +1,18 @@
+# Data
+pandas>=2.2
+pyarrow>=16
+
+# APIs
+spotipy>=2.24
+requests>=2.32
+python-dotenv>=1.0
+
+# Modelling
+scikit-learn>=1.5
+lightgbm>=4.5
+shap>=0.46
+
+# Analysis + app
+matplotlib>=3.9
+jupyter>=1.1
+streamlit>=1.40
